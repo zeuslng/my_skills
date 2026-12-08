@@ -1,0 +1,4 @@
+interface:
+  display_name: "Impeccable"
+  short_description: 设计、评审与优化前端界面
+  default_prompt: Use Impeccable to redesign, critique, audit, or polish this frontend.

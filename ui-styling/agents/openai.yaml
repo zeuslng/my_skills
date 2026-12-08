@@ -1,0 +1,3 @@
+interface:
+  display_name: "UI Styling"
+  short_description: "使用 shadcn/ui 与 Tailwind 创建可访问界面"
